@@ -44,14 +44,14 @@ Exercises in classes, inheritance, input, algorithms, and file handling. From th
 | [`pq.cpp`](./pq.cpp) | Implements Gregorian leap-year rules and returns 28 or 29 February days. A trailing unmatched brace blocks compilation. |
 | [`printstudent.cpp`](./printstudent.cpp) | Sets a student's ID and name with an insert method and prints them with a display method. |
 | [`QuadraticEqn.cpp`](./QuadraticEqn.cpp) | Calculates real roots from three coefficients. It takes sqrt before checking the discriminant, leaves a = 0 unchecked, and prints an array address. |
-| [`school management system.cpp`](./school%20management%20system.cpp) | Drafts a Windows student menu and record-entry prompts. The insert member declaration and placement are invalid, and record persistence is unfinished. |
-| [`sms.cpp`](./sms.cpp) | Windows console prototype for storing and searching student and teacher records in text files. Deletion removes individual matching lines, and some readers use a different field order from writers. Use disposable sample data. |
 | [`sorting.cpp`](./sorting.cpp) | Sketches selection sort and a minimum-index helper. Misspelled identifiers and mismatched arguments block compilation. |
 | [`student.cpp`](./student.cpp) | Assigns a student ID and name directly to public members and prints them. |
-| [`test.cpp`](./test.cpp) | Empty source file. |
 | [`testing.cpp`](./testing.cpp) | Runs another multi-customer discount calculation. Exact thresholds receive no discount, and one amount is read even for zero customers. |
 | [`throw.cpp`](./throw.cpp) | Prints a character's numeric code. The exception-handling example is commented out. |
 | [`tossp.cpp`](./tossp.cpp) | Prints the same C++ asterisk pattern as cpp.cpp. |
 | [`try.cpp`](./try.cpp) | Starter containing iostream and a namespace declaration. Has no main. |
-| [`Untitled1.cpp`](./Untitled1.cpp) | Empty source file. |
 | [`Untitled9.cpp`](./Untitled9.cpp) | Prints street ten times with a while loop and then invokes the Windows pause command. |
+
+## Standalone project
+
+The main school management prototype and its earlier draft moved to [School Management System in C++](https://github.com/johnnyoflagos/school-management-system-cpp).
