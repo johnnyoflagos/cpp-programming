@@ -11,7 +11,6 @@ Exercises in classes, inheritance, input, algorithms, and file handling. From th
 | [`22-03-2022.cpp`](./22-03-2022.cpp) | Reads an age and demonstrates throw and catch for ages below 18. It assumes numeric input. |
 | [`3.cpp`](./3.cpp) | Uses class methods to display a heading and print the hard-coded sum 120. |
 | [`5.cpp`](./5.cpp) | Uses private inheritance to access a multiplication method through a public display method. Prints 400. |
-| [`ade.c`](./ade.c) | Empty source file. |
 | [`area of a circle.cpp`](./area%20of%20a%20circle.cpp) | Prints approximations of the circle area formula. It takes no radius and performs no calculation. |
 | [`area of a rectangle.cpp`](./area%20of%20a%20rectangle.cpp) | Prints a rectangle formula with incorrect factors. Rectangle area is length times breadth. |
 | [`Area_Perimeter.cpp`](./Area_Perimeter.cpp) | Calculates an approximate sample standard deviation for four integer scores. The mean truncates and the helper falls off a non-void function. |
