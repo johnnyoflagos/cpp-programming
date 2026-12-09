@@ -1,0 +1,34 @@
+#include<iostream>
+using namespace std;
+		void info(){
+		string name, course, faculty;
+		int amount;
+				cout<< "Input Your Data: "<<endl; 
+	cout<< "Enter Your Full Name: "<<endl;
+	cin>>name;
+	cout<< "Enter Your Course: "<<endl;
+	cin>>course;
+	cout<< "Enter Your Faculty: "<<endl;
+	cin>>faculty;
+	cout<< "Enter The Amount: ";
+	cin>>amount;
+	
+}
+void grade()
+	{ int marks;
+  cout<< "Let's know whether you failed abi you passed. Oya enter your score. If you like lie.'" <<endl;
+cout<< "Enter Marks: "<<endl;
+cin>>marks;
+if(marks>=90 && marks<=100) cout<<"Your Grade is A ";
+else if(marks>=80 && marks<90) cout<<"Your Grade is A.";
+else if(marks>=70 && marks<80) cout<<"Your Grade is B.";
+else if(marks>=60 && marks<70) cout<<"Your Grade is C.";
+else if(marks>=50 && marks<60) cout<<"Your Grade is D.";
+else if(marks>=0 && marks<50) cout<<"Your Grade is F.";
+else cout<<"Invalid Marks.";}
+int main(){
+	info(); grade();
+	return 0;
+}
+
+
